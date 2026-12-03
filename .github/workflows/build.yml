@@ -105,7 +105,7 @@ jobs:
           # versions means changing one always starts from an empty cache.
           key: ${{ matrix.os }}-pact-plugins-${{ env.csv_plugin_version }}-${{ env.protobuf_plugin_version }}
 
-      - uses: pact-foundation/pact-cli@bd23962318473e49e9d6ccd84217637e045c36ec # main
+      - uses: pact-foundation/pact-cli@3dfa11873264ecb261497b3c185c7f7fc880fa5b # main
 
       - name: Install SSE plugin
         run: pact plugin install https://github.com/tienvx/pact-sse-plugin/releases/tag/0.1.0 -y
