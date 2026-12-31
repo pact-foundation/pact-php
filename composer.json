@@ -39,7 +39,7 @@
         "ramsey/uuid": "^4.7",
         "webonyx/graphql-php": "^15.14",
         "rector/rector": "^2.0",
-        "clue/framework-x": "^0.17.0",
+        "clue/framework-x": "^0.18.0",
         "grpc/grpc": "^1.57",
         "google/protobuf": "^5.0",
         "hosmelq/sse": "^0.1.0 || ^1.0"
